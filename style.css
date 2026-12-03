@@ -16,7 +16,8 @@ body {
 
 .box {
   width: 250px;
-  height: 350px;
+  min-height: 350px;
+  padding-bottom: 20px;
   box-shadow: 10px 10px 0px;
   border-radius: 10px;
   background: #FBFCFF;
@@ -36,7 +37,7 @@ img {
   align-items: center;
   justify-content: center;
   ;
-  height: 40%;
+  min-height: 132px;
   flex-flow: column;
   margin-top: 10px;
 }
@@ -77,4 +78,12 @@ i{
 }
 a{
   color: #000;
+}
+.save-contact {
+  display: inline-block;
+  padding: 10px 16px;
+  margin-top: 12px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  text-decoration: none;
 }
